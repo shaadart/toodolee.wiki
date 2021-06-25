@@ -1,0 +1,1 @@
+![friends, love](https://media4.giphy.com/media/xUPGcqPm00JNfp7v1e/giphy_s.gif?cid=ecf05e477xeuipjgodxo0nd2xdvtr6l23eb7xsj4vwxzriuo&rid=giphy_s.gif&ct=s)
