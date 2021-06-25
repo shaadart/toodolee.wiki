@@ -174,6 +174,17 @@ This works same as how setting Remainder works,
 [Reffering to this Line](https://github.com/madd-project/toodolee/blob/b5159e58f2b785ee262ec9fa32d01619a6af600b/lib/uis/addTodoBottomSheet.dart#L180)
 
 
+# What is getRemainderTime()
+
+One Most beautiful and elegant thing, that seriously reduces a good amount of code.
+
+This method senses the whatever String or more specifically time,
+and gives the outputs as according to them.
+
+Like if the Remainder has PM keyword in it. then it will change PM to 24-hour clock timings like 7:00 pm is 19:00
+If the Remainder has AM in it, let there be no change, except removing the AM keyword like how we were removing in PM.
+If the Remainder is 24 hours. then no need to make good changes.
+
 
 
 
