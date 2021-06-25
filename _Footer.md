@@ -1,6 +1,6 @@
-[Buy me a coffee](www.buymeacoffee.com/toodolee)
+[Buy me a coffee](https://www.buymeacoffee.com/toodolee)
 <br>
-[Instagram](instagram.com/toodolee)
+[Instagram](https://instagram.com/toodolee)
 <br>
 [Patreon](https://www.patreon.com/toodolee)
 <br>
