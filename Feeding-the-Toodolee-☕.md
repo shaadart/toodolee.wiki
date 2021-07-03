@@ -15,14 +15,21 @@ Toodolee wants to be one, needs to do,
 
 💯 ++
 
+***
+
 Without the light of your love, it can't happen, you are rising-sun.
 
 # Believes
 Toodolee believes in **rise up** We all want to rise up, You want to be at some other place, you want to be succeeded, you can do it, you have nothing in the world which is putting you down, if something is trying to do it, just buy it, create better or just destroy it.
 
 # Sponsor
-Remember, You should not do something that you can do, do what needs to be done. Today, This all is on you.
-Have it, This needs to be done.
+> Remember, You should not do something that you can do, do what needs to be done. Today, This all is on you.
+> Have it, This needs to be done.
+
+Sponsor on your favorite place! everything is the same and all of them will be appreciated.
+
+
+
 
 <a href="https://www.patreon.com/bePatron?u=56594323" data-patreon-widget-type="become-patron-button"><img  height='60' src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQunLSMHD5RmLHK6xBJOggK1_6ZfILmRHDmq6dr4gXayCVdfz2rahQ-xJkWtyuIOpBqmg&usqp=CAU"></a>
 
