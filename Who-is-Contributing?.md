@@ -153,3 +153,8 @@ Well, there are not many fonts... we are using in this App,
 
 #### ✍️ WorkSans
 https://fonts.google.com/specimen/Work+Sans
+
+
+#### Giphy - For Gifs
+https://giphy.com
+###### @Ames-staytrue on Giphy  
